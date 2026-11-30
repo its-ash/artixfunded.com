@@ -3,7 +3,7 @@
 // Public origin of the site, no trailing slash. Used for canonical URLs, og:image, sitemap and JSON-LD.
 // Set NUXT_PUBLIC_SITE_URL at BUILD time (the homepage is prerendered, so the value is baked into the HTML).
 // Default matches public/CNAME (the deploy domain).
-const siteUrl = (process.env.NUXT_PUBLIC_SITE_URL || 'https://prop.itsash.in').replace(/\/+$/, '')
+const siteUrl = (process.env.NUXT_PUBLIC_SITE_URL || 'https://artixfunded.com').replace(/\/+$/, '')
 
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',

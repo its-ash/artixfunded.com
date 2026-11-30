@@ -1,6 +1,6 @@
 .PHONY: build deploy
 
-# Static site → docs/ (GitHub Pages serves main:/docs at https://prop.itsash.in)
+# Static site → docs/ (GitHub Pages serves main:/docs at https://artixfunded.com)
 build:
 	npx nuxt generate
 

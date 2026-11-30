@@ -1,6 +1,6 @@
 # Artix Prop
 
-Marketing site for **Artix Prop**, the prop trading program of Artix Capital. Live at **https://prop.itsash.in**.
+Marketing site for **Artix Prop**, the prop trading program of Artix Capital. Live at **https://artixfunded.com**.
 
 It is a single-page Nuxt 4 site with WebGL hero scenes (three.js), scroll animation in plain CSS + JavaScript (GSAP only for the pinned hero), and a prerendered homepage, so all content and SEO metadata are in the static HTML.
 
@@ -33,7 +33,7 @@ This command:
 3. writes a commit message with a local LLM (see below)
 4. commits and pushes to `main`
 
-GitHub Pages serves `main:/docs` at `prop.itsash.in`. To build without committing, run `make build`.
+GitHub Pages serves `main:/docs` at `artixfunded.com`. To build without committing, run `make build`.
 
 ### Commit messages
 
@@ -50,7 +50,7 @@ If the LLM can't be reached, it falls back to `Deploy YYYY-MM-DD HH:MM`.
 
 - `public/CNAME` holds the custom domain; it is copied into `docs/` on every build.
 - `public/.nojekyll` stops GitHub's Jekyll from dropping the `docs/_nuxt` folder. Don't delete it.
-- The site origin used for canonical URLs, `og:image`, the sitemap and JSON-LD defaults to `https://prop.itsash.in` in `nuxt.config.ts`. You can override it at build time with `NUXT_PUBLIC_SITE_URL`.
+- The site origin used for canonical URLs, `og:image`, the sitemap and JSON-LD defaults to `https://artixfunded.com` in `nuxt.config.ts`. You can override it at build time with `NUXT_PUBLIC_SITE_URL`.
 
 ## Project layout
 

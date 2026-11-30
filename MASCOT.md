@@ -1,6 +1,6 @@
 # Artix Prop — Mascot Specification
 
-Canonical brand mascot specification for **Artix Prop** (`prop.itsash.in`), part of the **Artix Group**. Use this file as the single source of truth when generating new poses, scenes, or marketing visuals.
+Canonical brand mascot specification for **Artix Prop** (`artixfunded.com`), part of the **Artix Group**. Use this file as the single source of truth when generating new poses, scenes, or marketing visuals.
 
 ## Character Identity
 - **Species**: Stylized 3D polar bear (Arctic / Artix motif).

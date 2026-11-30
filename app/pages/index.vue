@@ -11,7 +11,7 @@ const description =
 const keywords =
   'Artix Prop, prop trading firm, funded trader program, 200K funded account, instant funding prop firm, 1-step trading challenge, 2-step trading challenge, 90% profit split, 24h prop payouts, nTrader, MetaTrader 5, Artix Capital'
 // Share card (1200×630). Bump ?v= so social platforms drop their cached copy.
-const ogImage = `${siteUrl}/og/artix-prop.jpg?v=5`
+const ogImage = `${siteUrl}/og/artix-prop.jpg?v=6`
 const ogAlt = 'Artix Prop — Get funded up to $200K. Keep up to 90% of profits, 24h payouts, no time limit.'
 
 useSeoMeta({
