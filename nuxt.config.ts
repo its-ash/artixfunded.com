@@ -19,6 +19,7 @@ export default defineNuxtConfig({
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'theme-color', content: '#050506' },
+        { name: 'color-scheme', content: 'dark' },
         { name: 'format-detection', content: 'telephone=no' }
       ],
       link: [
@@ -43,7 +44,14 @@ export default defineNuxtConfig({
     '/': { prerender: true }
   },
   nitro: {
-    prerender: { routes: ['/', '/sitemap.xml', '/robots.txt'] },
+    prerender: { routes: ['/', '/sitemap.xml', '/robots.txt', '/llms.txt'] },
+    hooks: {
+      'prerender:generate'(r) {
+        if (['/404.html', '/200.html'].includes(r.route) && typeof r.contents === 'string') {
+          r.contents = r.contents.replace('<head>', '<head><meta name="robots" content="noindex, follow">')
+        }
+      }
+    },
     // `nuxt generate` writes the static site to docs/, which GitHub Pages serves from the main branch.
     output: { publicDir: 'docs' }
   },

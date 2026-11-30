@@ -106,6 +106,11 @@ const go = (e: MouseEvent, href: string) => {
 
 <template>
   <header class="hdr" :class="{ scrolled, open }">
+    <div class="hdr__banner" role="status">
+      <span class="hdr__banner-dot" aria-hidden="true" />
+      <span>We are coming soon..</span>
+    </div>
+
     <div class="hdr__bar">
       <div class="hdr__left">
         <a href="#top" class="brand" aria-label="Artix Prop home" @click.prevent="$scrollTo?.(0)">
@@ -235,6 +240,37 @@ const go = (e: MouseEvent, href: string) => {
 .hdr.open {
   background: rgba(5, 5, 6, 0.86);
   border-bottom-color: rgba(255, 255, 255, 0.09);
+}
+.hdr__banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 34px;
+  padding: 6px 16px;
+  border-bottom: 1px solid rgba(var(--green-rgb), 0.28);
+  background: linear-gradient(
+    90deg,
+    rgba(var(--green-rgb), 0.12) 0%,
+    rgba(var(--green-rgb), 0.22) 50%,
+    rgba(var(--green-rgb), 0.12) 100%
+  );
+  background-color: #070905;
+  color: var(--neon-ink);
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  text-align: center;
+}
+.hdr__banner-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--neon);
+  box-shadow: 0 0 10px var(--neon);
+  flex-shrink: 0;
 }
 .hdr__bar {
   position: relative;

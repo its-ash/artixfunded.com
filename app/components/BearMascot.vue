@@ -14,6 +14,7 @@ const m = computed(() => mascot[props.pose])
     :height="m.h"
     :alt="decorative ? '' : m.alt"
     :loading="eager ? 'eager' : 'lazy'"
+    :fetchpriority="eager ? 'high' : undefined"
     decoding="async"
     draggable="false"
   />

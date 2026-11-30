@@ -124,7 +124,7 @@ const go = (e: MouseEvent, href: string) => {
         <nav v-for="c in cols" :key="c.title" class="ft__col" :aria-label="c.title">
           <div class="ft__col-head">
             <span class="ft__num">{{ c.n }}</span>
-            <h4>{{ c.title }}</h4>
+            <h2>{{ c.title }}</h2>
           </div>
           <ul>
             <li v-for="l in c.links" :key="l.label">
@@ -327,7 +327,7 @@ const go = (e: MouseEvent, href: string) => {
   color: var(--neon-ink);
   opacity: 0.85;
 }
-.ft__col h4 {
+.ft__col h2 {
   font-family: var(--font-mono);
   font-size: 11.5px;
   font-weight: 600;

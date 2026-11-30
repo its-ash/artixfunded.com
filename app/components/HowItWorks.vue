@@ -67,16 +67,18 @@ onBeforeUnmount(() => stop?.())
       </div>
 
       <div ref="list" class="hw__steps">
-        <div class="hw__bar"><div ref="fill" class="hw__bar-fill" /></div>
-        <article v-for="(s, i) in steps" :key="s.n" class="hw__step" :class="{ on: i <= active }">
-          <span class="hw__dot" />
-          <div class="hw__n">{{ s.n }}</div>
-          <h3>{{ s.title }}</h3>
-          <p>{{ s.text }}</p>
-          <div class="hw__tags">
-            <span v-for="t in s.tags" :key="t" class="chip">{{ t }}</span>
-          </div>
-        </article>
+        <div class="hw__bar" aria-hidden="true"><div ref="fill" class="hw__bar-fill" /></div>
+        <ol class="hw__list">
+          <li v-for="(s, i) in steps" :key="s.n" class="hw__step" :class="{ on: i <= active }">
+            <span class="hw__dot" aria-hidden="true" />
+            <div class="hw__n">{{ s.n }}</div>
+            <h3>{{ s.title }}</h3>
+            <p>{{ s.text }}</p>
+            <div class="hw__tags">
+              <span v-for="t in s.tags" :key="t" class="chip">{{ t }}</span>
+            </div>
+          </li>
+        </ol>
       </div>
     </div>
   </section>
@@ -150,6 +152,11 @@ onBeforeUnmount(() => stop?.())
 .hw__steps {
   position: relative;
   padding-left: 48px;
+}
+.hw__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 .hw__bar {
   position: absolute;

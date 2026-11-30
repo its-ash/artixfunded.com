@@ -4,7 +4,7 @@
  * and the scroll-linked effects in app/utils/motion.ts read it directly.
  */
 export default defineNuxtPlugin(() => {
-  const NAV_OFFSET = 80
+  const NAV_OFFSET = 114
 
   const scrollTo = (target: string | number | HTMLElement) => {
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches

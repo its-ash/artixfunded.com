@@ -1,0 +1,98 @@
+# Artix Prop (Artix Funded)
+
+> Artix Prop is the proprietary trading program of Artix Capital Ltd. Traders complete a 2-Step or 1-Step simulated evaluation—or select Instant Funding—for accounts from $5K to $200K, keep up to 90% of profits, receive payouts within 24 hours every 14 days, and can scale up to $2M.
+
+Last updated: 2026-11-30
+Canonical URL: https://artixfunded.com/
+
+## Key Facts
+- Operator: Artix Capital Ltd (International Business Company, Reg. No. 2023-00122, Saint Lucia)
+- Account Sizes: $5K, $10K, $25K, $50K, $100K, $200K (scalable up to $2M at +25% capital every 3 profitable months)
+- Profit Split: Up to 90% (80% starting split, 90% after third payout; up to 80% on Instant Funding)
+- Payouts: Every 14 days, processed within 24 hours via bank transfer, card, Neteller, Skrill, or USDT; evaluation fee refunded with first payout
+- Platforms: nTrader (desktop, web, mobile) and MetaTrader 5 (MT5)
+- Markets: 150+ instruments across forex, metals, energy, indices, stocks, and crypto (raw spreads from 0.0 pips)
+- Trading Rules: Unlimited evaluation time; news trading, weekend holding, Expert Advisors (EAs), and copy trading of own accounts allowed
+- Support: 24/5 human support via support@artixcapital.com and +44 7822 018441
+- Restricted Jurisdictions: United States, Cuba, Iraq, Myanmar, North Korea, Sudan, United Arab Emirates, and India
+- Disclosure: All Artix Prop evaluation and funded accounts are simulated accounts. Artix Capital Ltd operates as an offshore IBC and is not licensed or regulated as a financial services provider in Saint Lucia.
+
+## Funded Account Models
+
+### 2-Step Evaluation
+Lowest cost, most forgiving drawdown.
+- Phases: Phase 1 → Phase 2 → Funded
+- Account Sizes & One-Time Fees (USD): $5K: $39 | $10K: $69 | $25K: $159 | $50K: $279 | $100K: $499 | $200K: $949
+- Rules (Phase 1 / Phase 2 / Funded):
+  - Profit target: 8% / 5% / —
+  - Max daily loss: 5% / 5% / 5%
+  - Max overall loss: 10% / 10% / 10%
+  - Min. trading days: 3 / 3 / —
+  - Time limit: None / None / None
+  - Leverage: 1:100 / 1:100 / 1:100
+  - Profit split: — / — / Up to 90%
+
+### 1-Step Evaluation
+One target. Funded faster.
+- Phases: Evaluation → Funded
+- Account Sizes & One-Time Fees (USD): $5K: $59 | $10K: $99 | $25K: $199 | $50K: $339 | $100K: $579 | $200K: $1099
+- Rules (Evaluation / Funded):
+  - Profit target: 10% / —
+  - Max daily loss: 3% / 3%
+  - Max overall loss: 6% trailing / 6% trailing
+  - Min. trading days: 3 / —
+  - Time limit: None / None
+  - Leverage: 1:50 / 1:50
+  - Profit split: — / Up to 90%
+
+### Instant Funding
+Skip the test. Trade funded from day one.
+- Phases: Funded
+- Account Sizes & One-Time Fees (USD): $5K: $89 | $10K: $159 | $25K: $349 | $50K: $629 | $100K: $1149 | $200K: $2199
+- Rules (Funded):
+  - Profit target: —
+  - Max daily loss: 3%
+  - Max overall loss: 6% trailing
+  - Min. trading days: 5 before 1st payout
+  - Time limit: None
+  - Leverage: 1:30
+  - Profit split: Up to 80%
+
+## How It Works
+1. Choose your challenge: Pick 2-Step Evaluation, 1-Step Evaluation, or Instant Funding ($5K–$200K).
+2. Hit the target, respect the rules: Trade 150+ instruments with no time limit while staying within daily and overall drawdown limits.
+3. Get your funded account: Complete KYC and receive your funded credentials on nTrader or MetaTrader 5.
+4. Withdraw up to 90%: Request payouts every 14 days (processed in 24h) and scale up to $2M.
+
+## Frequently Asked Questions
+
+### What is Artix Prop?
+Artix Prop is the proprietary trading program of Artix Capital. You trade a simulated evaluation account; once you pass, you receive a funded account and keep up to 90% of the profits you generate.
+
+### Is there a time limit to pass the challenge?
+No. Every evaluation has unlimited time. You only need to meet the minimum trading days and reach the profit target without breaching the loss limits.
+
+### How and when do I get paid?
+You can request a payout every 14 days from your funded account. Requests are processed within 24 hours via bank transfer, card, Neteller, Skrill or USDT.
+
+### Which platforms and instruments can I trade?
+Trade on nTrader (desktop, web and mobile) or MetaTrader 5, with access to 150+ instruments across forex, metals, energy, indices, stocks and crypto.
+
+### Can I hold trades over news or the weekend?
+Yes. News trading, weekend holding, Expert Advisors and copy trading of your own accounts are allowed on all models.
+
+### Who can not join?
+Artix Capital does not provide services to citizens or residents of the United States, Cuba, Iraq, Myanmar, North Korea, Sudan, the United Arab Emirates and India.
+
+## Primary Sections
+- [Homepage](https://artixfunded.com/): Overview of Artix Prop funded trading accounts
+- [Funded Challenges](https://artixfunded.com/#challenges): Interactive configurator for 2-Step, 1-Step, and Instant Funding models
+- [How It Works](https://artixfunded.com/#how): Four-step funded trader path
+- [Payouts & Scaling](https://artixfunded.com/#payouts): 24h payout process, 90% profit split, $2M scaling plan, and platforms
+- [Trading Rules & FAQ](https://artixfunded.com/#faq): Answers on evaluation rules, platforms, payouts, and eligibility
+
+## Artix Group & Legal
+- [Artix Capital](https://artixcapital.com/): Parent multi-asset brokerage group
+- [Artix Global](https://artixglobal.com/): Global trading markets and liquidity
+- [Risk Disclosure](https://artixcapital.com/files/Risk-Disclosure-Policy.pdf): Full risk disclosure policy
+- [Privacy Policy](https://artixcapital.com/files/Privacy-Policy.pdf): Privacy policy

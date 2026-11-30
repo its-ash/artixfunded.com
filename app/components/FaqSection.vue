@@ -19,11 +19,13 @@ const open = ref<number | null>(0)
 
       <div class="fq__list">
         <div v-for="(f, i) in faqs" :key="f.q" v-reveal="i * 60" class="fq__item" :class="{ open: open === i }">
-          <button :aria-expanded="open === i" @click="open = open === i ? null : i">
-            <span class="fq__n">0{{ i + 1 }}</span>
-            <span class="fq__q">{{ f.q }}</span>
-            <span class="fq__icon" />
-          </button>
+          <h3 class="fq__heading">
+            <button type="button" :aria-expanded="open === i" @click="open = open === i ? null : i">
+              <span class="fq__n">0{{ i + 1 }}</span>
+              <span class="fq__q">{{ f.q }}</span>
+              <span class="fq__icon" aria-hidden="true" />
+            </button>
+          </h3>
           <div class="fq__a">
             <div><p>{{ f.a }}</p></div>
           </div>
@@ -52,6 +54,10 @@ const open = ref<number | null>(0)
 }
 .fq__item {
   border-bottom: 1px solid var(--line-strong);
+}
+.fq__heading {
+  margin: 0;
+  font: inherit;
 }
 .fq__item button {
   display: flex;

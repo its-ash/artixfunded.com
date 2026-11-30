@@ -102,7 +102,7 @@ onBeforeUnmount(() => stop?.())
   max-width: 1480px;
   margin: 0 auto;
   height: max(700px, 100svh);
-  padding-top: 84px; /* clears the fixed nav */
+  padding-top: 118px;
 }
 .hc__clip {
   position: absolute;

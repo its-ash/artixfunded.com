@@ -7,9 +7,9 @@ const url = `${siteUrl}/`
 
 const title = 'Artix Prop — Prop Trading Firm, Get Funded up to $200K'
 const description =
-  'Artix Prop is the prop trading firm by Artix Capital. Pass a 1- or 2-step challenge or get instant funding up to $200K, keep up to 90% of profits, payouts in 24h.'
+  'Artix Prop is the prop trading firm by Artix Capital. Pass a 1- or 2-step challenge or get instant funding up to $200K, keep up to 90% profit, 24h payouts.'
 const keywords =
-  'Artix Prop, prop trading firm, funded trader program, 200K funded account, instant funding prop firm, 1-step trading challenge, 2-step trading challenge, 90% profit split, 24h prop payouts, nTrader, MetaTrader 5, Artix Capital'
+  'Artix Prop, Artix Funded, prop trading firm, funded trader program, 200K funded account, instant funding prop firm, 1-step trading challenge, 2-step trading challenge, 90% profit split, 24h prop payouts, nTrader, MetaTrader 5, Artix Capital'
 // Share card (1200×630). Bump ?v= so social platforms drop their cached copy.
 const ogImage = `${siteUrl}/og/artix-prop.jpg?v=6`
 const ogAlt = 'Artix Prop — Get funded up to $200K. Keep up to 90% of profits, 24h payouts, no time limit.'
@@ -18,6 +18,8 @@ useSeoMeta({
   title,
   description,
   keywords,
+  author: 'Artix Capital Ltd',
+  applicationName: 'Artix Prop',
   robots: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
   themeColor: '#050506',
   ogType: 'website',
@@ -40,7 +42,10 @@ useSeoMeta({
 })
 
 const orgId = `${siteUrl}/#organization`
+const websiteId = `${siteUrl}/#website`
+const serviceId = `${url}#service`
 const prices = (m: (typeof models)[number]) => Object.values(m.prices)
+const lastModified = new Date().toISOString().slice(0, 10)
 const sitelinks = [
   { name: 'Funded Challenges', description: 'Compare 2-Step, 1-Step and Instant Funding accounts from $5K to $200K.', url: `${url}#challenges` },
   { name: 'How It Works', description: 'Four simple steps from sign-up to funded trading and 24-hour payouts.', url: `${url}#how` },
@@ -59,11 +64,24 @@ const jsonLd = {
       name: 'Artix Prop',
       alternateName: ['Artix Prop Trading', 'Artix Funded'],
       legalName: 'Artix Capital Ltd',
+      description,
       url,
-      logo: { '@type': 'ImageObject', url: `${siteUrl}/icon-512.png`, width: 512, height: 512 },
-      image: ogImage,
+      logo: {
+        '@type': 'ImageObject',
+        '@id': `${siteUrl}/#logo`,
+        url: `${siteUrl}/icon-512.png`,
+        width: 512,
+        height: 512
+      },
+      image: { '@type': 'ImageObject', url: ogImage, width: 1200, height: 630 },
       email: 'support@artixcapital.com',
       telephone: '+44 7822 018441',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Unit 1, La Place Creole Building, Rodney Village, Rodney Bay',
+        addressLocality: 'Gros-Islet',
+        addressCountry: 'LC'
+      },
       sameAs: ['https://artixcapital.com/', 'https://artixglobal.com/'],
       parentOrganization: { '@type': 'Organization', name: 'Artix Capital', url: 'https://artixcapital.com/' },
       contactPoint: {
@@ -76,10 +94,10 @@ const jsonLd = {
     },
     {
       '@type': 'WebSite',
-      '@id': `${siteUrl}/#website`,
+      '@id': websiteId,
       url,
       name: 'Artix Prop',
-      alternateName: 'Artix Prop Trading',
+      alternateName: ['Artix Prop Trading', 'Artix Funded'],
       description,
       inLanguage: 'en',
       publisher: { '@id': orgId }
@@ -103,43 +121,49 @@ const jsonLd = {
       name: title,
       description,
       inLanguage: 'en',
-      isPartOf: { '@id': `${siteUrl}/#website` },
+      dateModified: lastModified,
+      isPartOf: { '@id': websiteId },
       about: { '@id': orgId },
+      mainEntity: { '@id': serviceId },
       primaryImageOfPage: { '@type': 'ImageObject', url: ogImage, width: 1200, height: 630 }
     },
     {
-      '@type': 'HowTo',
-      '@id': `${url}#howto`,
-      name: 'How to get funded with Artix Prop',
-      description: 'From choosing a challenge to receiving up to 90% profit payouts in four steps.',
-      step: [
-        { '@type': 'HowToStep', position: 1, name: 'Choose your challenge', text: 'Pick a 2-Step, 1-Step or Instant Funding model and an account size from $5K to $200K.' },
-        { '@type': 'HowToStep', position: 2, name: 'Hit the target, respect the rules', text: 'Trade forex, metals, indices, stocks and crypto with no time limit while staying inside your drawdown.' },
-        { '@type': 'HowToStep', position: 3, name: 'Get your funded account', text: 'Pass KYC and receive your Artix Prop funded account on nTrader or MetaTrader 5 within hours.' },
-        { '@type': 'HowToStep', position: 4, name: 'Withdraw up to 90%', text: 'Request a payout every 14 days, processed in 24 hours to bank, card or crypto, and scale up to $2M.' }
-      ]
-    },
-    {
-      '@type': 'OfferCatalog',
-      '@id': `${url}#challenges`,
-      name: 'Artix Prop funded trader challenges',
-      itemListElement: models.map((m) => ({
-        '@type': 'Offer',
-        name: m.name,
-        description: m.tagline,
-        url: `${url}#challenges`,
-        seller: { '@id': orgId },
-        priceSpecification: {
-          '@type': 'PriceSpecification',
-          priceCurrency: 'USD',
-          minPrice: Math.min(...prices(m)),
-          maxPrice: Math.max(...prices(m))
-        }
-      }))
+      '@type': 'Service',
+      '@id': serviceId,
+      name: 'Artix Prop Funded Trading Program',
+      serviceType: 'Proprietary Trading Evaluation Program',
+      description,
+      url: `${url}#challenges`,
+      provider: { '@id': orgId },
+      hasOfferCatalog: {
+        '@type': 'OfferCatalog',
+        '@id': `${url}#challenges`,
+        name: 'Artix Prop Funded Trader Challenges',
+        itemListElement: models.map((m) => ({
+          '@type': 'Offer',
+          name: m.name,
+          description: m.tagline,
+          url: `${url}#challenges`,
+          availability: 'https://schema.org/InStock',
+          seller: { '@id': orgId },
+          itemOffered: {
+            '@type': 'Service',
+            name: m.name,
+            description: m.tagline
+          },
+          priceSpecification: {
+            '@type': 'PriceSpecification',
+            priceCurrency: 'USD',
+            minPrice: Math.min(...prices(m)),
+            maxPrice: Math.max(...prices(m))
+          }
+        }))
+      }
     },
     {
       '@type': 'FAQPage',
       '@id': `${url}#faq`,
+      isPartOf: { '@id': `${url}#webpage` },
       mainEntity: faqs.map((f) => ({
         '@type': 'Question',
         name: f.q,
@@ -151,7 +175,7 @@ const jsonLd = {
 
 useHead({
   link: [{ rel: 'canonical', href: url }],
-  script: [{ type: 'application/ld+json', innerHTML: JSON.stringify(jsonLd) }]
+  script: [{ type: 'application/ld+json', innerHTML: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }]
 })
 </script>
 
