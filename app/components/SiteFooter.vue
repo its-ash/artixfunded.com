@@ -197,13 +197,14 @@ const go = (e: MouseEvent, href: string) => {
       </div>
     </div>
 
-    <!-- Monumental Three.js 3D beveled titanium + glowing neon-lime Artix X wordmark -->
-    <ClientOnly>
-      <FooterWordmark />
-      <template #fallback>
-        <div class="ft__word-fb" aria-hidden="true">ARTIX</div>
-      </template>
-    </ClientOnly>
+    <div class="ft__wm relative z-0 mt-2 sm:mt-4">
+      <ClientOnly>
+        <FooterWordmark />
+        <template #fallback>
+          <div class="ft__word-fb" aria-hidden="true">ARTIX</div>
+        </template>
+      </ClientOnly>
+    </div>
   </footer>
 </template>
 
@@ -520,14 +521,25 @@ const go = (e: MouseEvent, href: string) => {
   color: var(--neon-ink);
   transform: translateY(-1px);
 }
+.ft__wm {
+  position: relative;
+  z-index: 0;
+  margin-top: 0.5rem;
+}
 .ft__word-fb {
-  text-align: center;
+  display: grid;
+  place-items: center;
+  height: clamp(185px, 25vw, 380px);
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 20vw;
-  line-height: 0.9;
-  color: rgba(255, 255, 255, 0.04);
-  -webkit-text-stroke: 1.5px rgba(var(--green-rgb), 0.35);
+  font-size: clamp(88px, 20vw, 260px);
+  letter-spacing: 0.08em;
+  color: rgb(245 247 250 / 0.92);
+}
+@media (min-width: 640px) {
+  .ft__wm {
+    margin-top: 1rem;
+  }
 }
 
 @media (max-width: 1024px) {
